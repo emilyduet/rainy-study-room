@@ -6,6 +6,8 @@
 
 **直接用（手機、電腦都可以，不用下載、不用註冊）：https://emilyduet.github.io/rainy-study-room/**
 
+影片：https://youtu.be/LEIU5xKxk08
+
 ![雨聲拉大，窗外的雨也變大](media/room.jpg)
 
 ## 怎麼用
